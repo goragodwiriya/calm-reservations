@@ -8,35 +8,57 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Spa-inspired color palette */
+    --background: 35 20% 95%;
+    --foreground: 140 15% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 140 15% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 140 15% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Sage green primary colors */
+    --primary: 120 25% 45%;
+    --primary-foreground: 0 0% 98%;
+    --primary-soft: 120 20% 75%;
+    --primary-light: 120 15% 85%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Warm earth tones */
+    --secondary: 35 30% 85%;
+    --secondary-foreground: 140 15% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Muted spa tones */
+    --muted: 35 15% 90%;
+    --muted-foreground: 140 10% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Accent earth colors */
+    --accent: 25 40% 80%;
+    --accent-foreground: 140 15% 15%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 120 10% 88%;
+    --input: 120 10% 88%;
+    --ring: 120 25% 45%;
 
-    --radius: 0.5rem;
+    /* Design tokens */
+    --radius: 0.75rem;
+    
+    /* Spa gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(120 25% 45% / 0.9), hsl(140 30% 35% / 0.8));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(120 15% 95%));
+    --gradient-section: linear-gradient(180deg, hsl(35 20% 95%), hsl(120 10% 92%));
+    
+    /* Shadows with spa warmth */
+    --shadow-soft: 0 4px 20px hsl(120 25% 45% / 0.1);
+    --shadow-card: 0 8px 32px hsl(140 20% 40% / 0.12);
+    --shadow-hero: 0 20px 60px hsl(120 30% 30% / 0.2);
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-gentle: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
     --sidebar-background: 0 0% 98%;
 
